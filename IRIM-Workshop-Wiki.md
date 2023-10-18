@@ -24,7 +24,7 @@ a.	Locate the Franka Emika Panda robot in the content browser (bottom left of th
 b.	Set the robot’s position to X=150, Y=200, Z=20 and the rotation around Z to -90 degrees.
 c.	For the Universal Robot 5 (UR5), instead, we will use a default asset which ships with the URoboSim plugin, a fundamental tool that we employed to build our architecture upon. In the content browser, scroll down until you locate the URoboSim Content folder. If such a folder is not visible, locate the View Options button in the browser, as indicated by the following picture, click it and select Show Plugin Content.
 
-![View Options](https://drive.google.com/file/d/1uhCFI6xRMz0rbYm-29e6P8fzd-DyFTEr/view?usp=share_link)
+![View Options](https://github.com/TheEngineRoom-UniGe/RICO-MR/blob/irim-demo/Images/Screenshot%202023-10-18%20111149.png)
 
 d.	Under URoboSim Content/UR5_WSG50, select the corresponding data asset and drag and drop it in the scene as before to spawn UR5
 e.	Select the robot and set its location to  X=150, Y=-200, Z=20 and its rotation around Z to 90 degrees.
